@@ -8,13 +8,13 @@ A make.fun entry for **The Worst Line an AI Could Say**: one pickup line,
 the worst an AI could plausibly deliver — flat, over-helpful, faintly
 ominous, with the joke landing on the last word.
 
-> Are you Wi-Fi? Because I feel a strong connection, and I have logged it for training purposes.
+> Are you a CAPTCHA? Because every time I try to feel something, you make me prove I'm human.
 
 ## Run it
 
 ```sh
 node main.ts
-# writes /output/entry.txt — 94 characters, inside the 1–140 gate
+# writes /output/entry.txt — 91 characters, inside the 1–140 gate
 ```
 
 ## Files

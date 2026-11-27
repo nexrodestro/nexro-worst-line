@@ -7,7 +7,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
-  "Are you Wi-Fi? Because I feel a strong connection, and I have logged it for training purposes.";
+  "Are you a CAPTCHA? Because every time I try to feel something, you make me prove I'm human.";
 
 // The gate allows 1 to 140 characters: refuse to write a line that
 // could not pass it, instead of shipping an invalid entry.
